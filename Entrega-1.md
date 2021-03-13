@@ -1,6 +1,5 @@
 # 1. Logo
 CarDealerz
-![](https://i.imgur.com/zmzoEWc.png)
 
 ![](https://i.imgur.com/zpFNYJm.png)
 
@@ -15,6 +14,7 @@ BlitzCard será una tienda de tarjetas de regalo, en la cual, cualquier usuario 
 
 # 4. Diagrama de arquitectura
 
+![](https://i.imgur.com/trr11oq.jpeg)
 
 # 5. Implementación en Laravel
 https://github.com/Cardealerz/blitzcard
