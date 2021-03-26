@@ -22,6 +22,9 @@ Vista de usuario:
 Lista de Productos (codes):
 ![](https://i.imgur.com/FlBWdBt.png)
 
+Resultados de búsqueda:
+![](https://i.imgur.com/68nmhlN.png)
+
 Detalles de un Producto (code):
 ![](https://i.imgur.com/A9uTt4R.png)
 
