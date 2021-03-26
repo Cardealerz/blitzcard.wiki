@@ -4,6 +4,8 @@ Vista login:
 Vista registro:
 ![](https://i.imgur.com/GgA39Cw.png)
 
+Vista de usuario:
+![](https://i.imgur.com/nK3507f.png)
 
 Vista de admin:
 ![](https://i.imgur.com/3ekJdsu.png)
