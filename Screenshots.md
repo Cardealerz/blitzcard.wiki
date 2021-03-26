@@ -1,33 +1,33 @@
-Login view:
+Vista login:
 ![](https://i.imgur.com/z09ALyM.png)
 
-Register view:
+Vista registro:
 ![](https://i.imgur.com/GgA39Cw.png)
 
 
-Admin view:
+Vista de admin:
 ![](https://i.imgur.com/3ekJdsu.png)
 
-Code Template panel:
+Panel Code Template:
 ![](https://i.imgur.com/Zrf1Z1h.png)
 
-Code Template adding:
+Agregando Code Template:
 ![](https://i.imgur.com/UGtxA2b.png)
 
-Code Template details and Code creation:
+Detalles Code Template y creación de Code:
 ![](https://i.imgur.com/iNs8uKi.png)
 
-Product (codes) list:
+Lista de Productos (codes):
 ![](https://i.imgur.com/FlBWdBt.png)
 
-Product (code) details:
+Detalles de un Producto (code):
 ![](https://i.imgur.com/A9uTt4R.png)
 
-Shopping cart:
+Carrito:
 ![](https://i.imgur.com/23aJFms.png)
 
-Payment History view:
+Vista de historial de pagos:
 ![](https://i.imgur.com/iuQRIyC.png)
 
-Payment Details view:
+Detalles de un pago:
 ![](https://i.imgur.com/eYkg8H5.png)
