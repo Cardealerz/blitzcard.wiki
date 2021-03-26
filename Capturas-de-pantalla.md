@@ -4,9 +4,6 @@ Vista login:
 Vista registro:
 ![](https://i.imgur.com/GgA39Cw.png)
 
-Vista de usuario:
-![](https://i.imgur.com/nK3507f.png)
-
 Vista de admin:
 ![](https://i.imgur.com/3ekJdsu.png)
 
@@ -18,6 +15,9 @@ Agregando Code Template:
 
 Detalles Code Template y creación de Code:
 ![](https://i.imgur.com/iNs8uKi.png)
+
+Vista de usuario:
+![](https://i.imgur.com/nK3507f.png)
 
 Lista de Productos (codes):
 ![](https://i.imgur.com/FlBWdBt.png)
