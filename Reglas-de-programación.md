@@ -5,7 +5,7 @@
 - Todas las vistas deben ser Blade. 
 - Ninguna vista debe incluir texto quemado, siempre debe usarse Lang.
 - Todas las vistas deben mantener un estilo visual consistente.
-- Cada push debe ser a su propia rama y debe cumplir el siguiente formato: 
+- Cada push debe ser a su propia rama y cada commit debe cumplir el siguiente formato: 
 
 ![](https://i.imgur.com/JQ4SjNe.png)
 - Cada pull request puede tener al menos un reviewer diferente al arquitecto, sin embargo, será la aprobación del arquitecto la que permitirá hacer el merge.
