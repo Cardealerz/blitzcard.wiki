@@ -14,7 +14,7 @@ BlitzCard será una tienda de tarjetas de regalo, en la cual, cualquier usuario 
 
 # 4. Diagrama de arquitectura
 
-![](https://i.imgur.com/B42Zf2p.png)
+![](https://i.imgur.com/C8g59ds.png)
 
 # 5. Implementación en Laravel
 https://github.com/Cardealerz/blitzcard
